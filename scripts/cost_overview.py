@@ -20,7 +20,7 @@ PERIODS = OrderedDict([
 PHASE_PERIOD = {
     "共通・日本": "common", "フィリピン": "baguio", "アフリカ周遊": "africa",
     "2校目": "capetown", "8月": "capetown",
-    "8月 南米・ペルー案": "aug", "アフリカ周遊（8月）": "aug",
+    "8月 南米・イグアス経由SA8-6": "aug", "8月 南米・ペルー案": "aug", "アフリカ周遊（8月）": "aug",
 }
 
 # 費目（列）。category 列 -> 費目キー

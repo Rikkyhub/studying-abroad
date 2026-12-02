@@ -414,7 +414,9 @@ details.sec>summary h2{text-decoration:none}
 details.more{margin:0} details.more>summary{cursor:pointer;list-style:none;color:var(--ink)}
 details.more>summary::-webkit-details-marker{display:none}
 details.more .hint{color:var(--link);font-size:.82rem;margin-left:4px;white-space:nowrap}
-details.more[open]>summary{font-weight:700;margin-bottom:4px} details.more[open]>summary .hint{display:none}
+details.more[open]>summary{margin-bottom:4px} details.more[open]>summary .hint{display:none}
+details.more>summary strong{font-weight:800}
+details.more[open]>summary:has(+.full>strong:first-child){display:none}
 details.more>.full{padding:6px 0 4px 12px;box-shadow:inset 2px 0 0 var(--line)}
 details.sec{margin:8px 0;border:1px solid var(--line);border-radius:var(--rad);background:var(--card)}
 details.sec>summary{cursor:pointer;padding:12px 16px;list-style:none}

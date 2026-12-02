@@ -1,4 +1,4 @@
-"""7か月・8月ペルー案の表示モデル。旧案の航空券とは排他的に集計する。"""
+"""7か月・8月南米（イグアス経由 SA8-6）の表示モデル。旧案の航空券とは排他的に集計する。"""
 import json
 from pathlib import Path
 
@@ -21,7 +21,7 @@ def ledger(rows, scenario="std"):
             for m in order[:amount-sum(months.values())]:
                 months[m] += 1
         result.append(dict(id=r["id"], item=r["item"], phase=r["phase"], country=r["country"],
-                           category=r["category"], note=r["note"] if r["id"].startswith("SA8-") or r["id"] == "AF-16" else "", amount=amount, months=months, source=r["source"],
+                           category=r["category"], note=r["note"] if r["id"].startswith(("SA8-", "SA86-")) or r["id"] == "AF-16" else "", amount=amount, months=months, source=r["source"],
                            saving=None if std is None or low is None else max(0, std-low)))
     if len({r["id"] for r in result}) != len(result):
         raise ValueError("予算明細のIDが重複しています")
