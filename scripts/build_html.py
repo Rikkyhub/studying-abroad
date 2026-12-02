@@ -110,11 +110,32 @@ def slug(text: str, used: dict) -> str:
     return s if n == 0 else f"{s}-{n}"
 
 
+def _first_sentence(plain: str, limit: int) -> str:
+    """本文の最初の1文（。で区切る）。長すぎるときは limit 文字で切り、…を付ける"""
+    m = re.search(r"。", plain)
+    first = plain[: m.end()] if m and m.end() <= limit else plain[:limit].rstrip() + ("…" if len(plain) > limit else "")
+    return first
+
+
 def collapse_long(html_str: str, limit: int = 120, head: int = 70) -> str:
-    """長い文は先頭だけを見せ、全文は開いて読めるようにする（段階的な表示）。短い文はそのまま"""
+    """長い文は先頭だけを見せ、全文は開いて読めるようにする（段階的な表示）。短い文はそのまま。
+    「<strong>ラベル</strong>：本文」の形なら、ラベルを見出し、本文の最初の1文を要約にして、開くと続きを出す（先頭の二重表示をしない）"""
     plain = html.unescape(re.sub(r"<[^>]+>", "", html_str)).strip()
     if len(plain) <= limit:
         return html_str
+    m = re.match(r"\s*<strong>([^<]{2,120})</strong>\s*([：:])\s*(.*)$", html_str, re.S)
+    if m:
+        label, rest_html = m.group(1), m.group(3)
+        label_full = label  # 開いたときは、出典や確認日まで含むラベルを全部出す
+        if "（" in label and label.split("（", 1)[0].strip():  # 見出しには、名前の部分だけを出す（（）の中の出典・日付は、開いたときに出す）
+            label = label.split("（", 1)[0].strip()
+        rest_plain = html.unescape(re.sub(r"<[^>]+>", "", rest_html)).strip()
+        first = _first_sentence(rest_plain, head + 30)
+        tail_plain_len = len(rest_plain) - len(first.rstrip("…"))
+        summary = (f'<strong>{label}</strong>：{html.escape(first)}'
+                   + (f'<span class="hint">（続き {tail_plain_len} 字）</span>' if tail_plain_len > 0 else ""))
+        return (f'<details class="more"><summary>{summary}</summary>'
+                f'<div class="full"><strong>{label_full}</strong>：{rest_html}</div></details>')
     return (f'<details class="more"><summary>{html.escape(plain[:head].rstrip())}…<span class="hint">（全文を開く）</span></summary>'
             f'<div class="full">{html_str}</div></details>')
 
@@ -899,8 +920,10 @@ def _station_costs(root: Path) -> dict:
         rs = [r for r in rows if r["id"] not in FLIGHT_IDS and (areas.PHASE_REGION.get(r["phase"], "common") == key or (key == "africa-aug" and r["id"].startswith("SA8-"))) and not r["no_amount"]]
         if rs:
             out[key] = build.yen(sum(r["est"]["std"] or 0.0 for r in rs))
-    if any(r["id"].startswith("SA8-") for r in rows):
-        out["southamerica-aug"] = out["africa-aug"]
+    if any(r["id"].startswith(("SA8-", "SA86-")) for r in rows):
+        rs = [r for r in rows if r["id"].startswith(("SA8-", "SA86-")) and r["id"] not in FLIGHT_IDS]
+        out["southamerica-aug"] = build.yen(sum(r["est"]["std"] or 0.0 for r in rs)) if rs else ""
+        out.setdefault("africa-aug", out["southamerica-aug"])
     return out
 
 
@@ -1029,7 +1052,7 @@ def now_short(root: Path = ROOT) -> str:
             f'<p class="sub">最優先の未完了は {len(open_p0)} 件。全件は <a href="docs/10-qa.html">確認待ち（QA）</a> と、各地域のページに。</p></section>')
 
 
-FLIGHT_IDS = ("PH-11", "PH-12", "AF-01", "AF-02", "AF-16", "AF-17", "AF-18", "AF-21", "SC-08", "SA8-out", "SA8-dom", "SA8-return")  # 国際線・国内線。バス・現地交通・査証は除外
+FLIGHT_IDS = ("PH-11", "PH-12", "AF-01", "AF-02", "AF-16", "AF-17", "AF-18", "AF-21", "SC-08", "SA8-out", "SA8-dom", "SA8-return", "SA86-out", "SA86-air", "SA86-return")  # 国際線・国内線。バス・現地交通・査証は除外
 
 
 def budget_cards(root: Path = ROOT) -> str:
@@ -1712,7 +1735,7 @@ FLIGHTS_MD = "12-flights.md"
 FLIGHT_GROUPS = [
     ("フィリピン", ("PH-11", "PH-12")),
     ("5月の周遊（日本→モーリシャス→マダガスカル→ビクトリアの滝周辺→ケープタウン）", ("AF-01", "AF-02", "AF-16", "AF-17", "AF-18", "AF-21")),
-    ("8月の南米経由・帰国", ("SA8-out", "SA8-dom", "SA8-return", "SC-08")),
+    ("8月の南米経由・帰国", ("SA8-out", "SA8-dom", "SA8-return", "SA86-out", "SA86-air", "SA86-return", "SC-08")),
 ]
 
 

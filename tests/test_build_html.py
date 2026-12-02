@@ -648,6 +648,28 @@ class ReadabilityTests(unittest.TestCase):
             self.assertNotRegex(m.group(1), r"<h[1-6]|<table")
         self.assertIn("<table", body)
 
+    def test_long_labeled_item_keeps_label_and_first_sentence_and_full_text(self):
+        from build_html import collapse_long
+        body = "<strong>外務省危険レベル（公式、2025-02-04発出）</strong>：ルバブ郡の国境地帯はレベル3。" + "詳しい説明。" * 30
+        out = collapse_long(body, limit=120, head=70)
+        summary = out.split("<summary>")[1].split("</summary>")[0]
+        self.assertIn("<strong>外務省危険レベル</strong>", summary)  # 見出しは名前だけ
+        self.assertIn("ルバブ郡の国境地帯はレベル3。", summary)  # 最初の1文は、途中で切らない
+        self.assertNotIn("公式、2025-02-04発出", summary)
+        full = out.split('<div class="full">')[1]
+        self.assertIn("公式、2025-02-04発出", full)  # 開くと、出典・日付つきの元の文が全部ある
+        self.assertEqual(full.count("詳しい説明。"), 30)
+
+    def test_short_item_is_left_alone(self):
+        from build_html import collapse_long
+        self.assertEqual(collapse_long("<strong>黄熱</strong>：必要", limit=120), "<strong>黄熱</strong>：必要")
+
+    def test_overview_august_row_is_the_sa8_6_model(self):
+        text = (ROOT / "docs" / "02-budget.html").read_text(encoding="utf-8")
+        self.assertIn("SA8-6", text)
+        self.assertNotIn("南米・ペルー案の1案だけ", text)
+        self.assertIn("標準と同額（仮）", text)  # 低予算・余裕の値がないことを、隠さず書く
+
     def test_wide_tables_are_marked(self):
         n = 8
         md = "| " + " | ".join(f"列{i}" for i in range(n)) + " |\n|" + "---|" * n + "\n| " + " | ".join("あ" for _ in range(n)) + " |\n"
