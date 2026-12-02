@@ -15,11 +15,11 @@ class DashboardTest(unittest.TestCase):
         self.assertTrue({"PH-11", "SA86-out", "SA86-return"} <= items.keys())
         self.assertFalse({"SC-08", "PH-12", "AU-01"} & items.keys())
         self.assertFalse([k for k in items if k.startswith("SA8-")])
-        self.assertEqual(items["SA86-food"]["amount"], 40000)
-        self.assertEqual(items["SA86-stay"]["amount"], 60000)
+        self.assertEqual(items["SA86-food"]["amount"], 25000)
+        self.assertEqual(items["SA86-stay"]["amount"], 50000)
         self.assertEqual(items["SA86-return"]["amount"], 152000)
-        # 8月の南米の標準の合計は、Issue #198 のモデル（約769,000円）と一致する
-        self.assertEqual(sum(v["amount"] for k, v in items.items() if k.startswith("SA86-")), 769000)
+        # 8月の南米の基本案A（Issue #214）は、帰国航空券を除いて501,000円
+        self.assertEqual(sum(v["amount"] for k, v in items.items() if k.startswith("SA86-") and k != "SA86-return"), 501000)
         for scenario in build.SCENARIOS:
             plan = ledger(rows, scenario)
             self.assertTrue(all(r["amount"] is not None for r in plan))

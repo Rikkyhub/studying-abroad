@@ -1052,7 +1052,7 @@ def now_short(root: Path = ROOT) -> str:
             f'<p class="sub">最優先の未完了は {len(open_p0)} 件。全件は <a href="docs/10-qa.html">確認待ち（QA）</a> と、各地域のページに。</p></section>')
 
 
-FLIGHT_IDS = ("PH-11", "PH-12", "AF-01", "AF-02", "AF-16", "AF-17", "AF-18", "AF-21", "SC-08", "SA8-out", "SA8-dom", "SA8-return", "SA86-out", "SA86-lpb", "SA86-return", "SA86-dom")  # 国際線・国内線。バス・現地交通・査証は除外
+FLIGHT_IDS = ("PH-11", "PH-12", "AF-01", "AF-02", "AF-16", "AF-17", "AF-18", "AF-21", "SC-08", "SA8-out", "SA8-dom", "SA8-return", "SA86-out", "SA86-air", "SA86-return")  # 国際線・国内線。バス・現地交通・査証は除外
 
 
 def budget_cards(root: Path = ROOT) -> str:
@@ -1735,7 +1735,7 @@ FLIGHTS_MD = "12-flights.md"
 FLIGHT_GROUPS = [
     ("フィリピン", ("PH-11", "PH-12")),
     ("5月の周遊（日本→モーリシャス→マダガスカル→ビクトリアの滝周辺→ケープタウン）", ("AF-01", "AF-02", "AF-16", "AF-17", "AF-18", "AF-21")),
-    ("8月の南米経由・帰国", ("SA8-out", "SA8-dom", "SA8-return", "SA86-out", "SA86-lpb", "SA86-return", "SA86-dom", "SC-08")),
+    ("8月の南米経由・帰国", ("SA8-out", "SA8-dom", "SA8-return", "SA86-out", "SA86-air", "SA86-return", "SC-08")),
 ]
 
 
