@@ -55,6 +55,26 @@ class MayPlanTests(unittest.TestCase):
         for old in [("TNR", "MRU"), ("MRU", "JNB"), ("VFA", "CPT"), ("VFA", "LVI")]:
             self.assertNotIn(old, pairs)
 
+    def test_legs_are_continuous_and_round_trips_split(self):
+        for v in ("A", "B1", "B2", "B3"):
+            seq = mp.legs_for(self.data, v)
+            for a, b in zip(seq, seq[1:]):
+                self.assertEqual(a["到着"], b["出発"], (v, a, b))
+        pairs = {(x["出発"], x["到着"]) for x in self.data["legs"]}
+        for back in [("AND", "TNR"), ("MOQ", "TNR"), ("SEM", "MSU"), ("VFA", "VFT")]:
+            self.assertIn(back, pairs)
+
+    def test_old_flight_amounts_are_not_in_current_budget(self):
+        import csv
+        with (REPO / "data" / "expenses.csv").open(encoding="utf-8", newline="") as f:
+            rows = {r["id"]: r for r in csv.DictReader(f)}
+        for i in ("AF-02", "AF-17", "AF-21", "AF-29"):
+            self.assertEqual([rows[i][s + "_local"] for s in ("low", "std", "high")], ["", "", ""], i)
+            for old in ("往復航空券", "MRU→JNB", "モーリシャス→ヨハネスブルグ", "ビクトリアフォールズ→ケープタウン"):
+                self.assertNotIn(old, rows[i]["item"], i)
+        budget = (REPO / "docs" / "02-budget.md").read_text(encoding="utf-8")
+        self.assertIn("60万円に収まるかは判定しない", budget)
+
     def test_fermi_nights_and_days(self):
         e = fermi_budget.read_assumptions(REPO)
         self.assertEqual(sum(x["quantity"] for x in e if x["unit"] == "泊"), 33)

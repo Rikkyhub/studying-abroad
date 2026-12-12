@@ -19,7 +19,7 @@ class MayAndAugustBudgetTest(unittest.TestCase):
         rows = fermi_budget.read_assumptions(ROOT)
         self.assertEqual(sum(x["quantity"] for x in rows if x["unit"] == "泊"), 33)
         self.assertEqual(sum(x["quantity"] for x in rows if x["kind"] == "食費"), 34)
-        self.assertEqual(sum(x[1] for x in fermi_budget.aggregate(ROOT).values()), 327900)
+        self.assertEqual(sum(x[1] for x in fermi_budget.aggregate(ROOT).values()), 332900)
         for country, expected in (("ジンバブエ", 2), ("ザンビア", 2), ("ボツワナ", 9), ("レソト", 5)):
             self.assertEqual(
                 sum(x["quantity"] for x in rows if x["country"] == country and x["unit"] == "泊"),

@@ -110,6 +110,13 @@ def validate(data: dict) -> list[str]:
         mid = [r for r in rows if r["区間"] in ("ジンバブエ・ザンビア", "ボツワナ", "レソト")]
         if sum(r["days"] for r in mid) != 18:
             errs.append(f"{p}: 5/17〜6/3が18日ではない")
+    for v in ("A", "B1", "B2", "B3"):
+        seq = legs_for(data, v)
+        for a, b in zip(seq, seq[1:]):
+            if a["到着"] != b["出発"]:
+                errs.append(f"{v}: 区間がつながらない（{a['到着']}→ の次が {b['出発']}→）")
+            if b["日付"][:5] < a["日付"][:5]:
+                errs.append(f"{v}: 区間の日付が逆順（{a['日付']}→{b['日付']}）")
     for x in data["legs"]:
         for k in ("出発", "到着"):
             if x[k] != "日本" and x[k] not in data["points"]:
@@ -332,15 +339,15 @@ def cost_block(data: dict) -> str:
     rows = []
     for v in ("A", "B1", "B2", "B3"):
         legs = legs_for(data, v)
-        known = [yen_of(x["参考料金"]) for x in legs if x["区分"] in ("空路", "未定")]
-        ksum = sum(k for k in known if k)
-        unknown = sum(1 for x in legs if x["区分"] in ("空路", "未定") and yen_of(x["参考料金"]) is None)
-        road_unknown = sum(1 for x in legs if x["区分"] == "陸路" and x["参考料金"] == "未確認")
+        air = [x for x in legs if x["区分"] in ("空路", "未定") and "に含む" not in x["参考料金"]]
+        ksum = sum(yen_of(x["参考料金"]) or 0 for x in air)
+        unknown = sum(1 for x in air if yen_of(x["参考料金"]) is None)
+        road_unknown = sum(1 for x in legs if x["区分"] == "陸路" and x["参考料金"] == "未確認" and "に含む" not in x["備考"])
         fl = flights_after_tnr(data, v)
         rows.append(f'<tr><th scope="row">{esc(VARIANT_NAME[v])}</th><td class="r">{fl}{"（未定区間あり）" if v == "B3" else ""}</td>'
                     f'<td class="r">¥{ksum:,}</td><td class="r">{unknown}区間</td><td class="r">{road_unknown}区間</td></tr>')
     return (f'<p>滞在費（宿泊・食費・陸路・サファリ・レソト乗馬など）の数量×仮単価：<b>低 ¥{low:,}／標準 ¥{std:,}／余裕 ¥{high:,}</b>'
-            f'（A・Bとも泊数・日数が同じなので同額。<a href="../research/africa-budget-fermi.html">予算表</a>）。</p>'
+            f'（<b>A・B1基準</b>。B2・B3はボツワナの泊数・陸路が変わるため<b>未試算</b>。<a href="../research/africa-budget-fermi.html">予算表</a>）。</p>'
             '<table class="t"><thead><tr><th>案</th><th class="r">航空区間数（TNR出国以降）</th><th class="r">参考額がある航空区間の小計</th><th class="r">運賃が未確認の航空区間</th><th class="r">料金が未確認の陸路区間</th></tr></thead><tbody>'
             + "".join(rows) + "</tbody></table>"
             '<p class="note">「小計」は参考額が分かっている区間だけの合計で、<b>総額ではありません</b>。未確認の区間は0円ではなく、運賃を取得してから足します。ビザ（KAZA等）・滝の入場料・ザンビアの任意観光は全体予算の別の行です。</p>')
