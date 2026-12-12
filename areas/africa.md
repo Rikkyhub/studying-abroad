@@ -4,6 +4,34 @@
 
 ## 1. 旅の要点
 
+**最新の比較（2026-12-13）**：5/4 日本発 → モーリシャス3日 → マダガスカル9日 → ジンバブエ・ザンビア4日／ボツワナ9日／レソト5日 → **6/4 ケープタウン着**の34日。レソトを**最後に行く案（A）**と**先に行く案（B）**を比べています。日程表・地図（空港とバスの目安）・体験の10段階評価・費用は **[5月アフリカ周遊の全体像](../maps/may-2027-plan.html)** にまとめました。編集正本は [レソト仮採用の2ルート比較](../research/215-may-africa-lesotho-plan.md) です。どちらも匿名モデルで、航空券・宿・ツアーは**未予約・未確定**、運賃や時刻は**未確認**です。
+
+| 区間 | A：レソト最後 | B：レソト先 | 日数 |
+|---|---|---|---:|
+| 日本→モーリシャス | 5/4 | 5/4 | 1 |
+| モーリシャス | 5/5〜7 | 5/5〜7 | 3 |
+| マダガスカル | 5/8〜16 | 5/8〜16 | 9 |
+| ジンバブエ・ザンビア | 5/17〜20 | 5/22〜25 | 4 |
+| ボツワナ | 5/21〜29 | 5/26〜6/3 | 9 |
+| レソト | 5月末〜6/3 | 5/17〜21 | 5 |
+| ケープタウン到着 | 6/4 | 6/4 | 1 |
+| 準備・予備 | 6/5〜6 | 6/5〜6 | 2 |
+
+**国別ページの見方**：この旅で各国のページを開く目的は、次のとおりです。
+
+| 国 | この旅で見るもの | 国別ページで分かること |
+|---|---|---|
+| [モーリシャス](../countries/mauritius.md) | ドードー展示・海底の滝（上空から） | 観光地の表、行き方、ビザ |
+| [マダガスカル](../countries/madagascar.md) | バオバブ並木・キツネザル（10点） | 日数モデル、国内線、安全・健康 |
+| [ジンバブエ](../countries/zimbabwe.md) | ビクトリアの滝・旧ジンバブエドル紙幣（10点） | 滝の入場料、KAZAビザ、国境 |
+| [ザンビア](../countries/zambia.md) | リビングストン（満月の虹などは未評価） | リビングストンの過ごし方、国境 |
+| [ボツワナ](../countries/botswana.md) | チョベのサファリ（10点）・ミーアキャット（8点） | カサネ〜マウンの陸路、サファリ料金 |
+| [レソト](../countries/lesotho.md) | 馬で山越え・山村泊（8点） | セモンコン・マレアレア、冬の寒さ、道路 |
+
+### 過去案：案G（比較の土台だった旧モデル）
+
+以下は以前の基準モデルで、**現在の比較案ではありません**（削除せず残しています）。
+
 2027年5月の周遊を、**マダガスカル先行＋ビクトリアの滝周辺3か国（ジンバブエ・ザンビア・ボツワナ）**で組み直す想定の**匿名モデル**です（Issue #77）。旅程・航空券・宿はすべて未確定で、**日数と費用はこれから調べる段階**です。予算の目安は60万円（航空券を含む）で、安全、費用、訪問国の数の順に優先します。
 
 **比較の土台にしている基準モデル（旧・案G）**：東京 → ムンバイ → モーリシャス → アンタナナリボ（マダガスカル）→ モーリシャス → ヨハネスブルグ → ビクトリアの滝周辺（ジンバブエ・ザンビア・ボツワナ）→ ケープタウン。約35日（5/3発の仮置き）。**これは採用した旅程ではありません。** Issue #137 の方針で、5月に**確定しているのは「5/4 日本発 → モーリシャス」だけ**で、それ以外の訪問国・順番・日数・ナミビアの有無はすべて比較中です。新しい比較（5月M0/M1、8月A0〜A12）は [5月×8月ルート再設計の比較](../research/137-route-redesign-comparison.md) と [ルート地図](../maps/route-map.html) にあります。航空券は利用者申告の参考値のみで未検証です。
@@ -15,6 +43,8 @@
 <!-- /AUTO:timeline -->
 
 ## 2. 旅の流れ（日ごと）
+
+> この節は**過去案（案G）**の日程です。最新のA・B比較は[全体像ページ](../maps/may-2027-plan.html)を見てください。
 
 日付と曜日、国、移動・観光・予備の別は、左の日付ごとの旅程と、**[ルート地図のカレンダー](../maps/route-map.html)**（日数案で切り替え）で見られます。35日分の表は [5月の再設計：マダガスカル先行＋ビクトリアの滝周辺3か国](../research/may-madagascar-vfa-redesign.md#day-1day-35乗継と国内移動を含む相対日モデル) にあります。
 
@@ -64,10 +94,10 @@
 | 費目 | 低予算 | 標準 | 余裕 |
 |---|---:|---:|---:|
 | 航空券・長距離移動 | ¥336,569 | ¥349,066 | ¥364,886 |
-| 宿泊 | ¥101,500 | ¥141,500 | ¥229,000 |
-| 食費・日用品 | ¥35,000 | ¥35,000 | ¥35,000 |
-| 現地交通 | ¥20,500 | ¥42,000 | ¥72,000 |
-| 観光・ツアー | ¥48,875 | ¥72,994 | ¥127,886 |
+| 宿泊 | ¥100,500 | ¥140,500 | ¥261,000 |
+| 食費・日用品 | ¥34,000 | ¥34,000 | ¥34,000 |
+| 現地交通 | ¥25,000 | ¥60,500 | ¥109,000 |
+| 観光・ツアー | ¥81,175 | ¥117,894 | ¥172,786 |
 | 授業料・ビザ | ¥7,910 | ¥7,910 | ¥7,910 |
 
 | 項目 | 区分 | 費目 | 現地通貨（標準） | 低予算 | 標準 | 余裕 |
@@ -78,23 +108,24 @@
 | モーリシャス→ヨハネスブルグ 片道直行便（航空会社（未定）） [出典](https://skyscanner.net/g/referrals/v1/flights/home?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_app_data) `AF-17` | 未確認 | 航空券・長距離移動 | 円建て | ¥55,000 | ¥55,000 | ¥55,000 |
 | ヨハネスブルグ→ビクトリアフォールズ 片道直行便（航空会社（未定）） [出典](https://skyscanner.net/g/referrals/v1/flights/home?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_app_data) `AF-18` | 未確認 | 航空券・長距離移動 | 円建て | ¥26,000 | ¥26,000 | ¥26,000 |
 | ビクトリアフォールズ→ケープタウン 片道（直行/経由比較）（航空会社（未定）） [出典](https://skyscanner.net/g/referrals/v1/flights/home?mediaPartnerId=2850210&utm_term=skyscanner_chatgpt_app_data) `AF-21` | 未確認 | 航空券・長距離移動 | 円建て | ¥47,000 | ¥47,000 | ¥47,000 |
-| マダガスカル宿泊費（食費はAF-11）（仮単価モデル（未検証）） [出典](https://github.com/Rikkyhub/studying-abroad/issues/80) `AF-15` | 未確認 | 宿泊 | 円建て | ¥26,000 | ¥39,000 | ¥65,000 |
-| モーリシャス宿泊（泊数×単価）（仮単価モデル（未検証）） [出典](https://github.com/Rikkyhub/studying-abroad/issues/80) `AF-23` | 未確認 | 宿泊 | 円建て | ¥21,000 | ¥30,000 | ¥42,000 |
-| ヨハネスブルグ宿泊（泊数×単価）（仮単価モデル（未検証）） [出典](https://github.com/Rikkyhub/studying-abroad/issues/80) `AF-24` | 未確認 | 宿泊 | 円建て | ¥9,000 | ¥12,000 | ¥18,000 |
-| VFA・Livingstone・Kasane宿泊（泊数×単価）（仮単価モデル（未検証）） [出典](https://github.com/Rikkyhub/studying-abroad/issues/80) `AF-25` | 未確認 | 宿泊 | 円建て | ¥31,500 | ¥40,500 | ¥72,000 |
-| ケープタウン入学前宿泊（泊数×単価）（仮単価モデル（未検証）） [出典](https://github.com/Rikkyhub/studying-abroad/issues/80) `AF-26` | 未確認 | 宿泊 | 円建て | ¥14,000 | ¥20,000 | ¥32,000 |
-| 35日間の食費（地域別単価×日数）（仮単価モデル（未検証）） [出典](https://github.com/Rikkyhub/studying-abroad/issues/80) `AF-11` | 未確認 | 食費・日用品 | 円建て | ¥35,000 | ¥35,000 | ¥35,000 |
-| VFA・Livingstone・Kasane間の日中送迎（区間数×単価）（仮単価モデル（未検証）） [出典](https://github.com/Rikkyhub/studying-abroad/issues/80) `AF-12` | 未確認 | 現地交通 | 円建て | ¥7,500 | ¥15,000 | ¥24,000 |
+| マダガスカル宿泊費（食費はAF-11）（仮単価モデル（未検証）） [出典](https://github.com/Rikkyhub/studying-abroad/issues/80) `AF-15` | 未確認 | 宿泊 | 円建て | ¥18,000 | ¥27,000 | ¥45,000 |
+| モーリシャス宿泊（泊数×単価）（仮単価モデル（未検証）） [出典](https://github.com/Rikkyhub/studying-abroad/issues/80) `AF-23` | 未確認 | 宿泊 | 円建て | ¥10,500 | ¥15,000 | ¥21,000 |
+| ジンバブエ・ザンビア・ボツワナ宿泊（泊数×単価）（仮単価モデル（未検証）） [出典](https://github.com/Rikkyhub/studying-abroad/issues/80) `AF-25` | 未確認 | 宿泊 | 円建て | ¥45,500 | ¥58,500 | ¥104,000 |
+| レソト（セモンコン）宿泊（泊数×単価）（仮単価モデル（未検証）） [出典](https://github.com/Rikkyhub/studying-abroad/issues/80) `AF-27` | 未確認 | 宿泊 | 円建て | ¥16,000 | ¥25,000 | ¥67,000 |
+| ケープタウン入学前宿泊（泊数×単価）（仮単価モデル（未検証）） [出典](https://github.com/Rikkyhub/studying-abroad/issues/80) `AF-26` | 未確認 | 宿泊 | 円建て | ¥10,500 | ¥15,000 | ¥24,000 |
+| 34日間の食費（地域別単価×日数）（仮単価モデル（未検証）） [出典](https://github.com/Rikkyhub/studying-abroad/issues/80) `AF-11` | 未確認 | 食費・日用品 | 円建て | ¥34,000 | ¥34,000 | ¥34,000 |
+| 昼間の陸路移動（国境・ボツワナ国内バス・レソト送迎。区間数×単価）（仮単価モデル（未検証）） [出典](https://github.com/Rikkyhub/studying-abroad/issues/80) `AF-12` | 未確認 | 現地交通 | 円建て | ¥12,000 | ¥33,500 | ¥61,000 |
 | マダガスカル日中の道路移動（回数×単価）（仮単価モデル（未検証）） [出典](https://github.com/Rikkyhub/studying-abroad/issues/80) `AF-22` | 未確認 | 現地交通 | 円建て | ¥13,000 | ¥27,000 | ¥48,000 |
 | ビクトリアの滝 入場料（ジンバブエ側＋ザンビア側）（ZimParks／Zambia Tourism） [出典](https://www.zambiatourism.com/updated-victoria-falls-entry-fees-for-zim-side/) `AF-07` | 未確認 | 観光・ツアー | USD 58 | ¥9,175 | ¥9,175 | ¥9,175 |
 | マダガスカル自然観光とガイド（回数×単価）（仮単価モデル（未検証）） [出典](https://github.com/Rikkyhub/studying-abroad/issues/80) `AF-14` | 未確認 | 観光・ツアー | 円建て | ¥15,000 | ¥24,000 | ¥36,000 |
 | リビングストンの滝以外の観光（ザンビア側の滝・サンセットクルーズ・博物館・夜間入場。任意のアクティビティ）（未定） [出典](https://en.wikivoyage.org/wiki/Livingstone) `AF-19` | 未確認 | 観光・ツアー | USD 100 | ¥8,700 | ¥15,819 | ¥42,711 |
 | チョベのサファリ・ボート（回数×仮単価）（仮単価モデル（未検証）） [出典](https://github.com/Rikkyhub/studying-abroad/issues/80) `AF-20` | 未確認 | 観光・ツアー | 円建て | ¥16,000 | ¥24,000 | ¥40,000 |
+| レソトの乗馬1泊2日（回数×仮単価）（仮単価モデル（未検証）） [出典](https://github.com/Rikkyhub/studying-abroad/issues/80) `AF-28` | 未確認 | 観光・ツアー | 円建て | ¥32,300 | ¥44,900 | ¥44,900 |
 | KAZA UNIVISA（ジンバブエ・ザンビア。ボツワナは日帰りまで）（入国管理（現地払い）） [出典](https://www.zambiaimmigration.gov.zm/kaza-univisa/) `AF-06` | 見積 | 授業料・ビザ | USD 50 | ¥7,910 | ¥7,910 | ¥7,910 |
-| **小計：公開価格表からの匿名の見積（見積と未確認の合計）** | － | － | － | **¥550,354** | **¥648,470** | **¥836,682** |
+| **小計：公開価格表からの匿名の見積（見積と未確認の合計）** | － | － | － | **¥585,154** | **¥709,870** | **¥949,582** |
 | うち 見積（出典あり） | － | － | － | ¥7,910 | ¥7,910 | ¥7,910 |
-| うち 未確認（対象日の料金・条件を要確認） | － | － | － | ¥542,444 | ¥640,560 | ¥828,772 |
-| 　内訳（標準）：航空券 ¥349,066（トップの「飛行機代」の内数）＋ 航空券以外の現地費 ¥299,404 | － | － | － | － | － | － |
+| うち 未確認（対象日の料金・条件を要確認） | － | － | － | ¥577,244 | ¥701,960 | ¥941,672 |
+| 　内訳（標準）：航空券 ¥349,066（トップの「飛行機代」の内数）＋ 航空券以外の現地費 ¥360,804 | － | － | － | － | － | － |
 
 金額は公開価格表からの**匿名の見積**です（実際の支払額ではありません）。通貨が異なる行は、下の「通貨と円換算」の参考レートで円に換算して合計しています（円未満は四捨五入）。区分の「未確認」は出典なしの推定または金額未入力で、見積と区別して表示しています。
 
@@ -110,8 +141,8 @@
 - AF-21：2026-11-08 Skyscanner 2027年5月月間参考約44743〜47067円。6月初旬の希望日については未検証のため47000円は条件付き仮置き。VFAからの片道運賃・乗継・荷物条件を確認する。 ／ 2026-11-08追記（PR #79）：リビングストン（LVI）発ケープタウン行きの直行をProflight公式で確認。2027年5月は月曜のみP0 050（08:40→11:40、5/1〜6/23）と金曜P0 054（12:05→15:05）。往復運賃の例US$563〜（過去1週間の予約例・片道ではない）。手荷物は国際線無料受託30kg。VFA（ジンバブエ側）発の直行は確認できず。VFA→CPTの47,000円と、LVI発の直行のどちらを採用するかは未確定。詳細は research/madagascar-day-models-and-vfa-to-cpt.md ／ 2026-11-18追記（Issue #177）：CPT⇄VFAは、Airlinkの旧公式時刻表にCPT→VFA 4Z390、FlightStatsにVFA→CPT 4Z391の掲載（2025年版・第三者）。これは空路短縮案（#168のR5）の関連情報として参照し、上の月間参考値と2027年の実売を分ける。2027年の運航・価格・荷物は未確認。
 - AF-15：フェルミ推定（数量×単価）の入力正本は research/africa-budget-fermi.md。2027年実売・市場平均ではなく仮の価格。二重計上を確認。
 - AF-23：フェルミ推定（数量×単価）の入力正本は research/africa-budget-fermi.md。2027年実売・市場平均ではなく仮の価格。二重計上を確認。
-- AF-24：フェルミ推定（数量×単価）の入力正本は research/africa-budget-fermi.md。2027年実売・市場平均ではなく仮の価格。二重計上を確認。
 - AF-25：フェルミ推定（数量×単価）の入力正本は research/africa-budget-fermi.md。2027年実売・市場平均ではなく仮の価格。二重計上を確認。
+- AF-27：フェルミ推定（数量×単価）の入力正本は research/africa-budget-fermi.md。2027年実売・市場平均ではなく仮の価格。二重計上を確認。
 - AF-26：フェルミ推定（数量×単価）の入力正本は research/africa-budget-fermi.md。2027年実売・市場平均ではなく仮の価格。二重計上を確認。
 - AF-11：フェルミ推定（数量×単価）の入力正本は research/africa-budget-fermi.md。2027年実売・市場平均ではなく仮の価格。二重計上を確認。
 - AF-12：フェルミ推定（数量×単価）の入力正本は research/africa-budget-fermi.md。2027年実売・市場平均ではなく仮の価格。二重計上を確認。
@@ -120,6 +151,7 @@
 - AF-14：フェルミ推定（数量×単価）の入力正本は research/africa-budget-fermi.md。2027年実売・市場平均ではなく仮の価格。二重計上を確認。
 - AF-19：積み上げ（USD、2026-11-10に滝の入場料を公式値へ訂正）：低予算（5日案）＝ザンビア側の滝10＋サンセットクルーズ45＝55／標準（7日案）＝滝10＋クルーズ60（45〜75の中央）＋博物館5＋満月夜間入場25＝100／余裕（9日案）＝滝10＋クルーズ75＋博物館5＋夜間25＋任意でラフティング155＝270。ザンビア側の滝の入場料USD10は、ザンビア観光局の公式表（2025年の公園入場料、国際訪問者1人1日。2027年は未確認、https://www.zambiatourism.com/park-entry-fees/ ／ countries/zambia.md）。旧版のUSD20はWikivoyageの旧値だった。クルーズ・博物館・夜間入場・ラフティングは準公式（Wikivoyage Livingstone、2021〜2023年）のままで、事業者の公式料金は未確認。ジンバブエ側の滝はAF-07、KAZA UNIVISAはAF-06に別計上。宿・食事・タクシーは含まない。5月の水量の多い時期はラフティングの催行可否が未確認。島ツアー（リビングストン島）は5月は期待しない。詳細は research/victoria-falls-chobe-livingstone-model.md
 - AF-20：フェルミ推定（数量×単価）の入力正本は research/africa-budget-fermi.md。2027年実売・市場平均ではなく仮の価格。二重計上を確認。
+- AF-28：フェルミ推定（数量×単価）の入力正本は research/africa-budget-fermi.md。2027年実売・市場平均ではなく仮の価格。二重計上を確認。
 - AF-06：ザンビア入国管理局（2026-11-08確認）：日本は対象国、USD50、12か月のうち最大30日、ザンビアとジンバブエを複数回往来できる。ボツワナはカズングラ国境経由の日帰りまで（チョベで宿泊する場合は別の入国手続き）。ビクトリアの滝周辺は5月の新案（Issue #77）の必須Aなので、全シナリオ同額。旧案の『低予算ルートでは不要（0円）』は外した。2027年の料金・条件は未確認 ／ main 側の一次照合（2026-11-02）: KAZA基本USD50、カード決済時の総額USD50.50（手数料USD0.50）は別条件 https://www.zambiaimmigration.gov.zm/for-residents/pricing-page/ 。日本はザンビア単独入国の査証免除対象 https://www.zambiaimmigration.gov.zm/nationals-who-dont-require-visa/ だが、KAZAはザンビアとジンバブエの両国往来用の任意の選択肢。日本旅券のザンビア単独査証料USD50を自動加算しない。2027年のKAZA価格・取得地点・ジンバブエ側の査証要件・決済方法・渡航条件は未確認。次：ザンビア入管最新料金/免除一覧とジンバブエ入管公式案内、実際の入国順に照らして再計算。
 <!-- /AUTO:cost -->
 
@@ -192,6 +224,7 @@ MNL＝マニラ、NBO＝ナイロビ、ADD＝アディスアベバ、TNR＝ア�
 | アフリカ | [南部アフリカ各国の日数・費用・体験の多様性](../research/southern-africa-countries.md) | 5月の国別日数・費用とS1〜S5の再比較（体験の多様性優先） | [biggameparks.org](https://biggameparks.org/rates)<br>[victoriafallsbridge.com](https://www.victoriafallsbridge.com/activities/victoria-falls-bungee-jumping/)<br>[anac.gov.mz](https://www.anac.gov.mz/en/parques/ponta-do-ouro/) | 2026-10-18 |
 | アフリカ | [【過去案】ケニア・ナイロビ短期滞在モデル](../research/archive-kenya-nairobi-short-stay.md) | ナイロビ3泊4日と半日サファリの匿名モデル試算 | [kws.go.ke](https://kws.go.ke/park/nairobi-national-park/)<br>[extern.api.etakenya.go.ke](https://extern.api.etakenya.go.ke/eligibility)<br>[nairobipark.org](https://nairobipark.org/half-day-nairobi-national-park-tour/) | 2026-10-18 |
 | アフリカ | [【過去案】5月仮旅程（MNL→NBO→CPT）の実現性](../research/archive-may-itinerary-nbo-to-cpt.md) | Day表つき2日程（現実型8か国・挑戦型10か国）・費用の式・出典の食い違い | [zic.co.tz](https://zic.co.tz/2026/10/07/public-notice-clarification-on-the-implementation-of-mandatoryinbound-travel-insurance-for-foreign-visitors-enteringzanzibar-and-tanzania-mainland)<br>[embamoc.jp](https://embamoc.jp/visas)<br>[dirco.gov.za](https://dirco.gov.za/canberra/yellow-fever/) | 2026-10-19 |
+| アフリカ | [5月アフリカ周遊：レソト仮採用の2ルート比較（A：レソト最後／B：レソト先）](../research/215-may-africa-lesotho-plan.md) | 34日の国別日程・移動区間（空路／陸路／未定）・体験の10段階評価・写真・費用の扱いの編集正本。全体像は maps/may-2027-plan.html（Issue #215、運賃・時刻は未確認） | [semonkonglodge.com](https://www.semonkonglodge.com/pony-trekking-in-lesotho/)<br>[flyairlink.com](https://www.flyairlink.com/)<br>[en.wikivoyage.org](https://en.wikivoyage.org/wiki/Gweta) | 2026-12-13 |
 | アフリカ | [5月の再設計：マダガスカル先行＋ビクトリアの滝周辺3か国（骨組み）](../research/may-madagascar-vfa-redesign.md) | 優先順位A/B/C・案の構成・比較表の枠・航空券の利用者申告値・次に調べること（Issue #77、調査はこれから） | － | 2026-11-08 |
 | アフリカ | [ビクトリアの滝周辺のモデルルート：チョベサファリとリビングストン滞在](../research/victoria-falls-chobe-livingstone-model.md) | チョベ日帰り・宿泊、リビングストンの滝以外の過ごし方、5/7/9日の日別モデルと料金（USD建て）。BWP・ZMWは円換算不可 | [chobezi.com](https://chobezi.com/chobe-day-trip-2/)<br>[en.wikivoyage.org](https://en.wikivoyage.org/wiki/Livingstone)<br>[zambiaimmigration.gov.zm](https://www.zambiaimmigration.gov.zm/kaza-univisa/) | 2026-11-08 |
 | アフリカ | [マダガスカルの日数モデルの費用の枠と、ビクトリアの滝周辺→ケープタウンの空路](../research/madagascar-day-models-and-vfa-to-cpt.md) | Proflight公式でLVI→CPT直行（2027年5月は月曜・金曜）を確認。マダガスカルは国内線運賃が未確認、MGAが円換算不可（Issue #77） | [proflight-zambia.com](https://proflight-zambia.com/flights/flights-from-livingstone/)<br>[flyairlink.com](https://flyairlink.com/network)<br>[en.wikivoyage.org](https://en.wikivoyage.org/wiki/Morondava) | 2026-11-08 |

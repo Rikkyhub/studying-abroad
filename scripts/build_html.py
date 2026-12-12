@@ -25,7 +25,7 @@ SOURCE_DIRS = ["areas", "research", "countries", "docs", "blog"]
 DATA_DIR = "data"
 GROUPS = {"areas": "地域別", "research": "現地調査", "countries": "国別（アフリカ・南米）", "docs": "計画・費用", "blog": "ブログ"}
 ISSUE_MAP = "09-issue-map.md"
-MAP_PAGES = [("world-map", "世界地図"), ("africa-map", "アフリカ地図"), ("africa-countries", "アフリカ国別地図"), ("southamerica-countries", "南米国別地図"), ("route-map", "ルート地図（5月・8月の案を選んで見る）")]  # scripts/build_maps.py が生成する maps/*.html
+MAP_PAGES = [("world-map", "世界地図"), ("africa-map", "アフリカ地図"), ("africa-countries", "アフリカ国別地図"), ("southamerica-countries", "南米国別地図"), ("route-map", "ルート地図（5月・8月の案を選んで見る）"), ("may-2027-plan", "5月アフリカ周遊の全体像（日程・地図・体験）")]  # scripts/build_maps.py が生成する maps/*.html
 MAP_GROUP = "ルート地図"
 ARCHIVE_PREFIX = "archive-"  # research/archive-*.md = 採用していない・古い比較案（案Gの前の資料）
 ARCHIVE_GROUP = "過去の比較案（参考）"
@@ -295,7 +295,13 @@ def build_panes(body: str, side_keys: tuple = SIDE_KEYS, reorder: bool = False) 
     html_ = f'<div class="pane"><div class="tabs" role="tablist">{"".join(tabs)}</div><div class="pane-body">{"".join(pans)}</div></div>'
     if reorder and side:
         # 国別ページ：左は概要・ビザ・安全を先に、確認日・区分などの注記は後ろに回す
-        intro = side + (f'<div class="side-meta">{intro}</div>' if intro.strip() else "")
+        # 「5月の周遊でこのページを見る目的」の囲みは、注記の後ろに埋もれないよう左列の先頭に出す
+        m = re.search(r"<blockquote><p><strong>5月の周遊でこのページを見る目的</strong>.*?</blockquote>", intro, re.S)
+        callout = ""
+        if m:
+            callout = m.group(0).replace("<blockquote>", '<blockquote class="trip-callout">', 1)
+            intro = intro.replace(m.group(0), "")
+        intro = callout + side + (f'<div class="side-meta">{intro}</div>' if intro.strip() else "")
     return intro, html_, heads
 
 

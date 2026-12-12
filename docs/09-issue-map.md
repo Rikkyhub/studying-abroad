@@ -50,6 +50,7 @@
 | [南部アフリカ各国の日数・費用・体験の多様性](../research/southern-africa-countries.html) | [#38](https://github.com/Rikkyhub/studying-abroad/issues/38) | 調査中 | 2026-10-18 |
 | [【過去案】ケニア・ナイロビ短期滞在モデル](../research/archive-kenya-nairobi-short-stay.html) | [#42](https://github.com/Rikkyhub/studying-abroad/issues/42) | 調査中 | 2026-10-18 |
 | [【過去案】5月仮旅程（MNL→NBO→CPT）の実現性](../research/archive-may-itinerary-nbo-to-cpt.html) | [#47](https://github.com/Rikkyhub/studying-abroad/issues/47) | 調査中 | 2026-10-19 |
+| [5月アフリカ周遊：レソト仮採用の2ルート比較（A：レソト最後／B：レソト先）](../research/215-may-africa-lesotho-plan.html) | [#215](https://github.com/Rikkyhub/studying-abroad/issues/215) | 作成中 | 2026-12-13 |
 | [5月の再設計：マダガスカル先行＋ビクトリアの滝周辺3か国（骨組み）](../research/may-madagascar-vfa-redesign.html) | [#77](https://github.com/Rikkyhub/studying-abroad/issues/77) | 作成中 | 2026-11-08 |
 | [ビクトリアの滝周辺のモデルルート：チョベサファリとリビングストン滞在](../research/victoria-falls-chobe-livingstone-model.html) | [#77](https://github.com/Rikkyhub/studying-abroad/issues/77) | 作成中 | 2026-11-08 |
 | [マダガスカルの日数モデルの費用の枠と、ビクトリアの滝周辺→ケープタウンの空路](../research/madagascar-day-models-and-vfa-to-cpt.html) | [#77](https://github.com/Rikkyhub/studying-abroad/issues/77) | 作成中 | 2026-11-08 |
