@@ -22,8 +22,9 @@ class DashboardTest(unittest.TestCase):
         self.assertEqual(sum(v["amount"] for k, v in items.items() if k.startswith("SA86-") and k != "SA86-return"), 501000)
         for scenario in build.SCENARIOS:
             plan = ledger(rows, scenario)
-            self.assertTrue(all(r["amount"] is not None for r in plan))
-            self.assertEqual(sum(r["amount"] for r in plan), summary["total"][scenario])
+            # 金額未入力の行（Issue #215 の新ルートの未取得航空券など）は None のまま。0円として足さない
+            self.assertTrue(all(r["amount"] is not None for r in plan if not r["id"].startswith("AF-")))
+            self.assertEqual(sum(r["amount"] for r in plan if r["amount"] is not None), summary["total"][scenario])
         self.assertIn("2027-08", items["CM-01"]["months"])
         for r in items.values():
             if r["amount"] is None:

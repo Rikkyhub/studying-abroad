@@ -524,6 +524,7 @@ tr[hidden]{display:none}
 .scroll table:has(td[data-label]) td.n,.scroll table:has(td[data-label]) td.c{text-align:left;white-space:normal}
 }
 @media(max-width:480px){html{font-size:calc(15.5px * var(--fs,1))} th,td{padding:7px 9px} h1,.page-head h1{font-size:1.3rem;min-width:0;word-break:break-all}}
+.trip-callout{border:1px solid #D55E00;background:rgba(213,94,0,.08);padding:8px 12px;margin:0 0 12px;border-radius:6px}
 """
 
 BASE_CSS = TOKENS + COMPONENTS

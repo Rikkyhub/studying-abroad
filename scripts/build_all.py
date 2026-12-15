@@ -18,7 +18,7 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-STEPS = ["build.py", "build_html.py", "build_maps.py", "build_country_map.py", "build_sa_country_map.py", "build_route_map.py", "build_single.py", "build_app.py"]
+STEPS = ["build.py", "build_html.py", "build_maps.py", "build_country_map.py", "build_sa_country_map.py", "build_route_map.py", "build_may_plan.py", "build_single.py", "build_app.py"]
 
 
 def main(argv=None):

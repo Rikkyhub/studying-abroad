@@ -15,12 +15,12 @@ def expenses():
 
 
 class MayAndAugustBudgetTest(unittest.TestCase):
-    def test_may_country_entries_preserve_35_days_34_nights_and_total(self):
+    def test_may_country_entries_preserve_34_days_33_nights_and_total(self):
         rows = fermi_budget.read_assumptions(ROOT)
-        self.assertEqual(sum(x["quantity"] for x in rows if x["unit"] == "泊"), 34)
-        self.assertEqual(sum(x["quantity"] for x in rows if x["kind"] == "食費"), 35)
-        self.assertEqual(sum(x[1] for x in fermi_budget.aggregate(ROOT).values()), 266500)
-        for country, expected in (("ジンバブエ", 4), ("ザンビア", 2), ("ボツワナ", 3)):
+        self.assertEqual(sum(x["quantity"] for x in rows if x["unit"] == "泊"), 33)
+        self.assertEqual(sum(x["quantity"] for x in rows if x["kind"] == "食費"), 34)
+        self.assertEqual(sum(x[1] for x in fermi_budget.aggregate(ROOT).values()), 332900)
+        for country, expected in (("ジンバブエ", 2), ("ザンビア", 2), ("ボツワナ", 9), ("レソト", 5)):
             self.assertEqual(
                 sum(x["quantity"] for x in rows if x["country"] == country and x["unit"] == "泊"),
                 expected)

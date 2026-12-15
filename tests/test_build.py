@@ -211,8 +211,12 @@ class UnpricedVsZeroTest(unittest.TestCase):
         for rid in ("AF-14", "AF-15", "AF-20", "AF-22", "PH-12"):
             self.assertEqual((rows[rid]["low_local"], rows[rid]["std_local"], rows[rid]["high_local"]), ("", "", ""), rid)
             self.assertEqual(rows[rid]["status"], "未確認", rid)
-        for rid in ("AF-01", "AF-02", "AF-17", "AF-18", "AF-21"):
+        for rid in ("AF-01", "AF-18"):
             self.assertNotEqual(rows[rid]["std_local"], "", rid)
+            self.assertEqual(rows[rid]["status"], "未確認", rid)
+        # Issue #215：旧ルートの参考額（MRU往復・MRU→JNB・VFA→CPT）は履歴へ移し、新区間は金額未入力
+        for rid in ("AF-02", "AF-17", "AF-21", "AF-29"):
+            self.assertEqual(rows[rid]["std_local"], "", rid)
             self.assertEqual(rows[rid]["status"], "未確認", rid)
 
 

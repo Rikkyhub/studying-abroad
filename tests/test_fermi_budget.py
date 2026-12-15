@@ -47,7 +47,7 @@ class MarkdownBudgetTest(unittest.TestCase):
         self.assertEqual(by_id["AF-22"]["category"], "現地交通費")
         self.assertEqual(by_id["AF-16"]["category"], "航空券・長距離移動")
         self.assertEqual(by_id["AF-19"]["currency"], "USD")
-        self.assertEqual(len(result), len(old) + 4)
+        self.assertEqual(len(result), len(old) + 5)
 
     def test_reject_double_priced_rows(self):
         old = legacy_expenses()
